@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashley Nicole Senecida Personal Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+        }
+
+        header {
+            background-color: #FFB6C1;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ffe4e9;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d6336c;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .main {
+            padding: 100px 20px 20px;
+        }
+
+        h2 {
+            color: #00CED1;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: auto;
+            border-radius: 15px;
+            border: 3px solid #FFB6C1;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .list-box li {
+            background: #ffe4e9;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #FFB6C1;
+            list-style: none;
+        }
+
+        .home-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .home-image {
+            flex: 0 0 auto;
+        }
+
+        .home-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #FFB6C1;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .home-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .home-image {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>Ashley Nicole Senecida Personal Website</header>
+
+<nav>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('about')">About Me</a>
+    <a onclick="showSection('contact')">Contact</a>
+    <a onclick="showSection('hobbies')">Hobbies</a>
+    <a onclick="showSection('interests')">Interests</a>
+</nav>
+
+<div class="main">
+
+    <!-- HOME -->
+    <section id="home" class="section active">
+        <div class="home-container">
+
+            <!-- Image on the left -->
+            <div class="home-image">
+                <img src="Ashley.jpeg" alt="My Picture" class="profile-img">
+            </div>
+
+            <!-- Text on the right -->
+            <div class="home-text">
+                <h1>Ashley Nicole S. Senecida</h1>
+                <p>BSIT Student</p>
+                <p>Wattpader | Music listener</p>
+                <p>
+                    Welcome to my personal website! I love watching anime, especially comedy and sports genres. 
+                    I also enjoy reading stories on Wattpad because it makes me feel like I’m part of the scene, 
+                    and music is something I can never go without.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Ashley Nicole Senecida, and I am currently taking the Bachelor of Science in 
+            Information Technology (BSIT) program at Batangas State University in Balayan, Batangas. 
+            I was born on May 27, 2007, and I live in Calatagan, Batangas. My favorite colors are pink and purple, 
+            and I enjoy listening to calm and relaxing music.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <ul>
+            <li><strong>Email:</strong> ashleynicolesamontanezsenecida@gmail.com</li>
+            <li><strong>Phone:</strong> +63 992 941 0203</li>
+            <li><strong>Facebook:</strong> 
+                <a href="https://www.facebook.com/ashley.nicole.senecida" target="_blank">
+                    Ashley Nicole Senecida
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <!-- HOBBIES -->
+    <section id="hobbies" class="section">
+        <h2>Hobbies</h2>
+        <ul class="list-box">
+            <li>Reading Books</li>
+            <li>Cooking</li>
+            <li>Playing Volleyball</li>
+            <li>Listening to Horror Stories</li>
+        </ul>
+    </section>
+
+    <!-- INTERESTS -->
+    <section id="interests" class="section">
+        <h2>Interests</h2>
+        <ul class="list-box">
+            <li>Watching Anime</li>
+            <li>Watching Horror Movies</li>
+            <li>Watching K-Drama</li>
+            <li>Supporting the K-pop Group SEVENTEEN</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 Ashley_Nicole_Senecida.</p>
+</footer>
+
+<script>
+    function showSection(sectionId) {
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(sectionId).classList.add('active');
+    }
+</script>
+
+</body>
+</html> 

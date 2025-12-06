@@ -1,0 +1,98 @@
+<style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+        }
+
+        header {
+            background-color: #FFB6C1;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #ffe4e9;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d6336c;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .main {
+            padding: 100px 20px 20px;
+        }
+
+        h2 {
+            color: #00CED1;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: auto;
+            border-radius: 15px;
+            border: 3px solid #FFB6C1;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .list-box li {
+            background: #ffe4e9;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #FFB6C1;
+            list-style: none;
+        }
+
+        .home-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .home-image {
+            flex: 0 0 auto;
+        }
+
+        .home-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #FFB6C1;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .home-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .home-image {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
